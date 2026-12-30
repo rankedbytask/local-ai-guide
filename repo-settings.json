@@ -1,0 +1,18 @@
+{
+  "name": "local-ai-guide",
+  "description": "Practical guides to running AI locally with Ollama, LM Studio and llama.cpp on Windows, macOS and Linux.",
+  "homepage": "https://rankedbytask.com/local-ai",
+  "topics": [
+    "local-ai",
+    "local-llm",
+    "ollama",
+    "lm-studio",
+    "llama-cpp",
+    "llm",
+    "open-weight-models",
+    "windows",
+    "macos",
+    "linux"
+  ],
+  "social_preview": "assets/header.png"
+}
